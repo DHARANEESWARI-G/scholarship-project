@@ -1,0 +1,16 @@
+/* Full height for root container */
+  #root {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* Ensure the entire app takes up full screen height */
+    width: 100%;
+  }
+  
+  /* Body styling */
+  body {
+    line-height: 1.6;
+  }
+  
+ 
+  
+  
